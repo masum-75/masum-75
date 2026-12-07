@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Banner.svg" width="100%" alt="MD. MASUM Banner" />
+  <img src="Banner-Modern.svg" width="100%" alt="MD. MASUM Banner" />
 </div>
 <h3 align="center">Microbiology Student · ML & AI · Web Developer</h3>
 <br/>
